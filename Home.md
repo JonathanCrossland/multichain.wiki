@@ -27,24 +27,11 @@ This library divides the calls into
  - MultiChainClient.Wallet
  - MultiChainClient.Stream
 
+# Create 
 
-## Create your own chain
+[MultiChain Starter](https://github.com/JonathanCrossland/multichain/wiki/MultiChain-Starter)
 
-
-create 
-[https://www.multichain.com/developers/creating-connecting/](https://www.multichain.com/developers/creating-connecting/)
-
-and run your test chain
-
-NOTE: This library is only available for v1 RPC
-
-## Set up your connection
-
-- edit your multichain.conf
-- add port to your firewall 
-- allow your ip
-
-*example multichain.conf* (use your settings)
+*You will need credentials*
 
 rpcuser=multichainrpc
 rpcpassword=1jm2VNf2MdGK8ULQiMGg7Q4C8Jy89BJrzNJ5y9Mj7qaS
