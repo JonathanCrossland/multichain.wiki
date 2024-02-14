@@ -16,8 +16,6 @@ The Source is in Visual Studio 2022 Community Edition.
 
 The compiled Assemblies is targeting 4.8 and Core 6.0
 
-NUGET: https://www.nuget.org/packages/LucidOcean.MultiChain/0.0.0.11
-
 This library divides the calls into 
  - MultiChainClient.Address
  - MultiChainClient.Asset
