@@ -1,7 +1,5 @@
 
-**Latest Version**
 
-[Nuget](https://www.nuget.org/packages/LucidOcean.MultiChain)
 
 
 # LucidOcean.MultiChain Assembly
@@ -9,6 +7,7 @@
 The library is an unofficial wrapper for multichain_cli JSON RPC. 
 
 ***
+[Latest Nuget](https://www.nuget.org/packages/LucidOcean.MultiChain)
 [MultiChain Starter](https://github.com/JonathanCrossland/multichain/wiki/MultiChain-Starter)
 ***
 
