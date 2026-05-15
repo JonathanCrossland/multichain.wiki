@@ -1,4 +1,22 @@
 
+ANNOUNCEMENT:
+
+How many people are using this in production these days? Are you using the MultiChain Blockchain?
+Do you need this updated and maintained?
+
+Should I spend any time on this library?
+
+Silence means 'We don't use it' else comment below to let me know.
+
+Kindly
+Jonathan
+
+# Add your comment
+
+
+
+
+
 
 
 
